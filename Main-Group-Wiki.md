@@ -32,3 +32,9 @@
  - All members finished up the user scenarios.
  - For each user scenario, our team made their respective activity diagrams.
  - Sketches for user case diagrams are made which will be added next week.
+
+# Week 6
+- Amardo worked on state diagrams.
+- Frei and Kev worked on dataflow diagrams.
+- (Both of those to be added on github after digitalized.
+- Aldi digitalized Use case Diagram and made database template.
