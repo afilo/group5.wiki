@@ -42,15 +42,14 @@ Weeks represent the weeks where the group has done useful work. They are ordered
 - Aldi digitalized Use case Diagram and made database template.
 
 # Week 7
-- Amardo did few User-Interface sketches for several pages that we are going to implement.
+- Amardo did few User-Interface sketches for several pages that we are going to implement. Also worked on state diagrams.
 - Frei made some database models for Django to represent Clients and some of their functions.
 - Kevin helped with some UI changes, also finished up a logo for the software.
-- Amardo worked on state diagrams.
 - Aldi worked on the back-end code. Finished up most of the database models.
 
 # Week 8
 - Kevin and Frei finished up collaboration diagrams as well as sequence diagrams.
-- Amardo worked on class diagrams as well as fixed some requirements.
+- Amardo worked on class diagrams as well as fixed some requirements. Also made most of front-end interfaces for employees and client pages. 
 - Aldi finished up some employee and client django implementations.
 
 # Week 9
