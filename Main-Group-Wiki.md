@@ -1,3 +1,5 @@
+Weeks represent the weeks where the group has done useful work. They are ordered but might not be consecutive. 
+
 # Week 1
  - General introduction to the group.
  - Learned about each other's skills and experience so we can divide work more efficiently.
@@ -11,7 +13,7 @@
  - Decided on using certain languages and frameworks for our application:
     - Backend: Python using Django Framework
     - Frontend: HTML/CSS/JS
-    - Database: Google Firebase
+    - Database: MongoDB
 
 # Week 3
  - Our team will be called Clifford Systems and our main application will have the logo on it.
@@ -35,6 +37,21 @@
 
 # Week 6
 - Amardo worked on state diagrams.
-- Frei and Kev worked on dataflow diagrams.
-- (Both of those to be added on github after digitalized.
+- Frei and Kevin worked on dataflow diagrams.
+- (Both of those to be added on github after being digitalized.
 - Aldi digitalized Use case Diagram and made database template.
+
+# Week 7
+- Amardo did few User-Interface sketches for several pages that we are going to implement.
+- Frei made some database models for Django to represent Clients and some of their functions.
+- Kevin helped with some UI changes, also finished up a logo for the software.
+- Amardo worked on state diagrams.
+- Aldi worked on the back-end code. Finished up most of the database models.
+
+# Week 8
+- Kevin and Frei finished up collaboration diagrams as well as sequence diagrams.
+- Amardo worked on class diagrams as well as fixed some requirements.
+- Aldi finished up some employee and client django implementations.
+
+# Week 9
+- Finishing up what was left and making sure what we have uploaded is correct.
