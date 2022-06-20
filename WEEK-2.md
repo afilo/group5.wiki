@@ -1,0 +1,1 @@
+During the second week we had some meetings where we came to an agreement to go with Amardo's idea. We talked about how will the application work and what languages we will use. We decided to go with Python using Django Framework for the Back-end part, HTML/CSS/JS for the Front-end part and MongoDB for the database. 
